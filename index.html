@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Internship Board</h1>
+        <p>Find Your Dream Internship</p>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search internships..."
+            >
+
+            <select id="domainFilter">
+                <option value="all">All Domains</option>
+                <option value="web development">Web Development</option>
+                <option value="data analytics">Data Analytics</option>
+                <option value="java">Java</option>
+                <option value="python">Python</option>
+            </select>
+        </section>
+
+        <section id="internshipList" class="internship-list">
+
+            <div class="card" data-domain="web development">
+                <h2>Web Development Intern</h2>
+                <p>Company: Tech Solutions</p>
+                <p>Domain: Web Development</p>
+                <p>Duration: 2 Months</p>
+            </div>
+
+            <div class="card" data-domain="data analytics">
+                <h2>Data Analyst Intern</h2>
+                <p>Company: Data World</p>
+                <p>Domain: Data Analytics</p>
+                <p>Duration: 3 Months</p>
+            </div>
+
+            <div class="card" data-domain="java">
+                <h2>Java Developer Intern</h2>
+                <p>Company: Code Hub</p>
+                <p>Domain: Java</p>
+                <p>Duration: 2 Months</p>
+            </div>
+
+            <div class="card" data-domain="python">
+                <h2>Python Developer Intern</h2>
+                <p>Company: Python Labs</p>
+                <p>Domain: Python</p>
+                <p>Duration: 3 Months</p>
+            </div>
+
+        </section>
+
+        <p id="noResults" hidden>
+            No internships found!
+        </p>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
